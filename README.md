@@ -1,4 +1,4 @@
-# SETU Compliance Policy RAG Chatbot
+# Compliance Policy RAG Chatbot
 
 ![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python)
 ![LangChain](https://img.shields.io/badge/LangChain-1.2-green)
